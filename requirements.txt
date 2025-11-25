@@ -1,0 +1,9 @@
+langchain
+langchain-groq
+langgraph
+psycopg2-binary
+python-dotenv
+langchain-community
+streamlit
+pyarrow==14.0.1
+
